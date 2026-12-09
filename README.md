@@ -20,6 +20,7 @@ SIM-REAL-WITNESS — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/sim-real-witness)](https://api.reuse.software/info/github.com/anulum/sim-real-witness)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17640/badge)](https://www.bestpractices.dev/projects/17640)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24988958.svg)](https://doi.org/10.5281/zenodo.24988958)
 
 Sim Real Witness is being built to compare a declared simulator and actual fabric under the same complete network and logical inputs. It will retain spike matching, rate and observable-state differences, optional measured-energy comparison and the measurement chain's uncertainty. This checkout contains repository validation tooling and documentation. Full foundation qualification is in progress. There is no installed simulation-to-fabric comparison package, paired runner, public comparison command or qualified fidelity certificate.
 
@@ -41,7 +42,7 @@ Seven repository controls inspect metadata, source attribution, workflows, depen
 
 Use the exact environment in [Contributing](CONTRIBUTING.md). Named commands are make metadata, make source-provenance, make workflows, make dependencies, make docs, make inventory and make licence. Full CI/preflight belongs in CI or an explicitly admitted pre-push environment. See [Validation](VALIDATION.md).
 
-Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). No released comparison package, actual fabric acquisition, numerical guarantee, physical result, DOI or hosted service is claimed.
+Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). No released comparison package, actual fabric acquisition, numerical guarantee, physical result or hosted service is claimed.
 
 ## Licence
 
