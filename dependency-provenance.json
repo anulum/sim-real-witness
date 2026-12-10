@@ -3576,8 +3576,8 @@
     {
       "active_dependencies": [],
       "active_extras": [],
-      "installed_metadata_path": "uv-0.13.12.dist-info/METADATA",
-      "installed_metadata_sha256": "0961b450d077c2a7961d33bf7135a075924cc65ec7f32ee34d1c5af8fec204e2",
+      "installed_metadata_path": "uv-0.13.13.dist-info/METADATA",
+      "installed_metadata_sha256": "60615349144472ae9ed416e73846bd3aafb956776731d358ff7eea22e0ee01fc",
       "licence_classifiers": [],
       "licence_expression": "MIT OR Apache-2.0",
       "licence_label": null,
@@ -3587,14 +3587,14 @@
       "requires_python": ">=3.8",
       "role": "direct",
       "source_artifact": {
-        "bytes": 17871043,
-        "filename": "uv-0.13.12-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+        "bytes": 17864788,
+        "filename": "uv-0.13.13-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "b474962e22ab0a1ee00921698763df427e944c166e27b0699c7f87db4dc80f7a",
-        "url": "https://files.pythonhosted.org/packages/a7/96/b45e5b4fe983d24d331b0466184ac7047d2498e666731606322408f5cf09/uv-0.13.12-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        "sha256": "282acd989aab172885143c209d8ecf3b5cce1d38a8756f243567853039f26dde",
+        "url": "https://files.pythonhosted.org/packages/98/42/8826fee580a06e9f8dff54ea832cd742f802f1d0e8e8472b3326b2b487ef/uv-0.13.13-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
       },
-      "source_metadata_observation_sha256": "6b90c9574342a9e52ad2ac7399d6bac13a7933e70b69a325d68604bbc17e8b36",
-      "version": "0.13.12"
+      "source_metadata_observation_sha256": "338d0d0635da51143bdfcbb906232da73c317aa7111a41d769e031b7f354845a",
+      "version": "0.13.13"
     },
     {
       "active_dependencies": [
@@ -3758,22 +3758,22 @@
     ],
     "file_sha256": {
       ".github/dependabot.yml": "1a2bf2eb17675fe8c032cd64563b50bc63ac348d6c0628756ddb59abe786c9f3",
-      ".github/workflows/ci.yml": "5ef9bf1152b97e2d068ba8266a559046c0b8c8a2f3605483e40c7a396377abe5",
-      ".github/workflows/codeql.yml": "4f363f7973ab248c7e7618056cb582b26a87b50f0b4166e6450d61f76150f6a3",
-      ".github/workflows/docs.yml": "b748efbd2eee46d2070a84cc200e80e2cf1000d50178b1ae550c0fcb85a36053",
-      ".github/workflows/pre-commit.yml": "d069de66a7efcb4235868bda0d46e94cc31a23128e6744ed453ea2602c049403",
-      ".github/workflows/sbom.yml": "6f2b6e090fd354926dd33cce61d981e7160ab3c1058d28e8fac090d88c834362",
+      ".github/workflows/ci.yml": "99d3977bcf2f95f435e592dd09ec9886bb51854adfef64d85162163e054f94d7",
+      ".github/workflows/codeql.yml": "b5aff906828c60c877c3bca6772cd15269affba3eafed62facda9997fdf63731",
+      ".github/workflows/docs.yml": "adea9c139fcd5274678ba60af9a8c3d242c79732dd78b2881530dc18c400a3fc",
+      ".github/workflows/pre-commit.yml": "997ed0bd8d31a4e2ec715087a5ec81309330339c0b760afc985f9b9cf5d71ab5",
+      ".github/workflows/sbom.yml": "d1de176044e040300920785687d0bf69ef4393485a733bc2c06832bb09f7f48a",
       ".github/workflows/scorecard.yml": "77ee5cddddc03eba308c1136f7fe044f139ce8b0211a687717e327882ea0d044",
-      ".github/workflows/security-audit.yml": "bb68702be10def98236a658ee791a715c26adfd641149c3b107e82a1cbfe3997",
+      ".github/workflows/security-audit.yml": "4befbd5c3768690400d158a1cd0ed7614031d9e12c9418d00fe48432ac566520",
       ".pre-commit-config.yaml": "086e3062773ac6c4d267b2e9d8f0d83c3f8477bac03271cc254f6b999102896d",
       "Makefile": "7fb54dbc5258fa6e2038bc3ad0d94c77cfb17652e0098b11bbfe50608bcbd3d3",
       "native-tool-provenance.json": "7742a39ce7441beaaf5d795aa46aa4fa4346fa343975049627030fe815c62eb0",
       "pyproject.toml": "d827c602734e0acb7cbc53e5441d190c0e18da811ccc4cbf8939301d2a0150c7",
-      "requirements-dev.in": "0314d296cc4947808c55e0583a106632f04b65b6841c66303a78039fe62a4483",
-      "requirements-dev.txt": "64e6ee9de57c9415a346e70d60f410470e1b13139c3bd64e9387453c12d1c115",
+      "requirements-dev.in": "68a9c5cd5e1550ec6d452b63c8a1ed40e15acc3dc033f4edbc80fd575deabc84",
+      "requirements-dev.txt": "8a078c380d90cd8cf2600a71faef918c64f83a724a7e71c2c77f6e442faedbc4",
       "requirements-rejection.in": "1be3cea1a9dfde85b6a031f2720a63107b9f4ded6355eb7cc7f608c9549ac001",
       "requirements-rejection.txt": "456ada2c6590d7cae43fd195f55376bd7cb36a8c52ba38b8be26a67f01f314c7",
-      "workflow-provenance.json": "066e75b1db3d6e0366b4a6efabe6cee4c8d1f625843f08a08072d7cb568e856a"
+      "workflow-provenance.json": "77457dee1e67d681d175c7e56111cc4515cafa38f593ad8380d4cc3166847533"
     },
     "installed_metadata_sha256": {
       "mkdocs-1.6.1.dist-info/METADATA": "fc27725a75617c8fa3a63108f1086ec2149071d6f8edf790a30b586f7700b34e",
@@ -3805,7 +3805,7 @@
       "sortedcontainers-2.4.0.dist-info/METADATA": "eedf115109e215001e904da0882851beae50b03c0b0161a8b9e74b7cfd679473",
       "reuse-6.3.0.dist-info/METADATA": "a8e3c76cf70a11c555b7cb9e182e4fa83fdd927a1b5ea865cbd187c673fdafc7",
       "cfgv-3.5.0.dist-info/METADATA": "ae126b80e15f39d0feff7368cefea2ea6478fdcedcde52918d0f58b668e19137",
-      "uv-0.13.12.dist-info/METADATA": "0961b450d077c2a7961d33bf7135a075924cc65ec7f32ee34d1c5af8fec204e2",
+      "uv-0.13.13.dist-info/METADATA": "60615349144472ae9ed416e73846bd3aafb956776731d358ff7eea22e0ee01fc",
       "defusedxml-0.7.1.dist-info/METADATA": "369d3cef64870daf849fba711cb8d05a7efe3c8d9ab0f763adc34079fe378bb1",
       "types_jsonschema-4.26.0.20260518.dist-info/METADATA": "7af18c9d3615313f0ac672f074ca2e53c3db69613a802ff7935d90dbeba56063",
       "griffelib-2.3.0.dist-info/METADATA": "66d575ce43e8872523e16f662dbf8c626cfb213485cbe1d7cfeb53f8ccffa7f4",
