@@ -12,7 +12,7 @@ SIM-REAL-WITNESS — repository foundation
 
 ## Context
 
-Equal network-class labels, repeated simulator traces and an optimal-looking assignment do not prove simulation-to-fabric fidelity. Missing state, clock uncertainty and modeled energy can otherwise hide important differences.
+Equal network-class labels, repeated simulator traces and an optimal-looking assignment do not prove simulation-to-fabric fidelity. Missing state, clock uncertainty and modelled energy can otherwise hide important differences.
 
 ## Decision
 

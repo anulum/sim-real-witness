@@ -56,7 +56,7 @@ EXCLUDED = frozenset(
 SELECTED_ORIGINALS = {
     "LICENSE": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee",
     "LICENSES/AGPL-3.0-or-later.txt": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee",
-    "REUSE.toml": "ea4996edb756651358d004583c9775da765309f39eb25915f06c091a38383483",
+    "REUSE.toml": "c5a7fed7631d59f702fca96d00c4c4260a2c2c7b47584045ea8e916dec1cc6aa",
     "docs/assets/anulum_logo.png": "fe4b3b24226e87045d4aac09284f30ee8a83bd95f9af0509272a063e284067d3",
     "docs/assets/anulum_logo_company.jpg": "9da6307f95e6873a8cfd832711198585f3c941643ba34e294ecdee75c969ac98",
     "docs/assets/fortis_studio_logo.jpg": "2ca030309b1c4a8dafcf0cf9de57d2b44fa6ff7725aa915ddb1bdd4718dc9b06",
@@ -92,7 +92,9 @@ SELECTED_ORIGINALS = {
     "docs/assets/sc_neurocore_target_state.svg": "2d1891201c8864152e42e9723120c6e709e588d9ef4f47d2e8d92cbd9774b2d0",
     "docs/assets/sim-real-witness_header.png": "197c01d5124e4061d0a14b84b6e2982acf5eed6d8045b4112009f3846b26eea2",
 }
-COMMENT_SUFFIXES = frozenset({".py", ".md", ".yml", ".yaml", ".toml", ".cff", ".in", ".txt"})
+COMMENT_SUFFIXES = frozenset(
+    {".py", ".md", ".yml", ".yaml", ".toml", ".cff", ".in", ".ini", ".txt"}
+)
 COMMENT_NAMES = frozenset(
     {".editorconfig", ".gitattributes", ".gitignore", "Makefile", "CODEOWNERS"}
 )
