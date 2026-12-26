@@ -93,7 +93,7 @@ SELECTED_ORIGINALS = {
     "docs/assets/sim-real-witness_header.png": "197c01d5124e4061d0a14b84b6e2982acf5eed6d8045b4112009f3846b26eea2",
 }
 COMMENT_SUFFIXES = frozenset(
-    {".py", ".md", ".yml", ".yaml", ".toml", ".cff", ".in", ".ini", ".txt"}
+    {".py", ".md", ".yml", ".yaml", ".toml", ".cff", ".in", ".ini", ".sh", ".txt"}
 )
 COMMENT_NAMES = frozenset(
     {".editorconfig", ".gitattributes", ".gitignore", "Makefile", "CODEOWNERS"}
