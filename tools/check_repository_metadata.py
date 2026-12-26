@@ -22,7 +22,7 @@ REPOSITORY_NAME = "SIM-REAL-WITNESS"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/sim-real-witness"
-LOCK_SHA256 = "528069ba816690b45a865124c0b3c1a6696d20dcc715ea939313fbeb710f2417"
+LOCK_SHA256 = "8378ae67b48e5d29fa3da03435600431eee12c60d397055556b91e3d2eb33ded"
 MAX_INPUT_BYTES = 1_048_576
 
 
