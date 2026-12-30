@@ -22,7 +22,7 @@ REPOSITORY_NAME = "SIM-REAL-WITNESS"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/sim-real-witness"
-LOCK_SHA256 = "b4646b7d214fcd22eca449a4221bbbfc9b982e9b4a6237c25ce5e69cde8c669a"
+LOCK_SHA256 = "9f5b28beb15aa28e3b1a6679b1e63e0cd5b5eb4617d43f5cbc972a64b44cd17c"
 MAX_INPUT_BYTES = 1_048_576
 
 
@@ -67,7 +67,7 @@ class Report:
 
         Returns
         -------
-        dict
+        dict[str, object]
             Gate, scope, status and controlled located reasons.
         """
         status = {0: "pass", 2: "refused", 3: "unavailable", 4: "invalid"}[self.exit_code]
@@ -84,7 +84,7 @@ def repository_schema() -> dict[str, object]:
 
     Returns
     -------
-    dict
+    dict[str, object]
         Source-selected identity, empty claims, planned names and toolchain tuple.
 
     Notes
@@ -188,7 +188,7 @@ def validate_repository_metadata(root: Path) -> Report:
 
     Parameters
     ----------
-    root : pathlib.Path
+    root : Path
         Caller-selected repository containing the three fixed input paths.
 
     Returns
@@ -251,9 +251,9 @@ def main(argv: list[str] | None = None, *, output: TextIO | None = None) -> int:
 
     Parameters
     ----------
-    argv : list of str or None, optional
+    argv : list[str] | None
         Explicit command arguments, or the current process arguments.
-    output : text stream or None, optional
+    output : TextIO | None
         Report destination, defaulting to standard output.
 
     Returns

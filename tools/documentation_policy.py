@@ -21,7 +21,7 @@ MAX_BYTES = 2_097_152
 SITE_PATH = "/sim-real-witness/"
 SELECTED_INPUTS = {
     "mkdocs.yml": "394b1f40f60f1e9c58cfdcf7fd025071706a4fe78f29ebe2dce09e433d861020",
-    "tools/documentation_hooks.py": "9820e83b8a0f7a66f6e6c4bb30f7eb3b3a9f5b173d5aa72709a899438cbcd11d",
+    "tools/documentation_hooks.py": "d7ba0418b33925efa81444fdcc0c00f2e38e76f7ae46679c6f2106ff114aead4",
     "CITATION.cff": "d6c42dc51a57be62817e05a604013a6a1d040d839f68e75b1fb3da2872dfcd88",
     ".zenodo.json": "18413488d4eb9e15ca29682469eada2caf7aed6d765ae5b5ba3e3aa43ca42598",
 }
@@ -185,7 +185,7 @@ def validate_documentation_configuration(root: Path) -> DocumentationReport:
 
     Parameters
     ----------
-    root : pathlib.Path
+    root : Path
         Caller-selected checkout; no builder or documented module is invoked.
 
     Returns
