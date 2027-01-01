@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # SIM-REAL-WITNESS — local repository metadata validation
@@ -22,7 +22,7 @@ REPOSITORY_NAME = "SIM-REAL-WITNESS"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/sim-real-witness"
-LOCK_SHA256 = "e1079665eec659ddc0e7d8c4cc507baf6fc8b1369c2d8dd1aa5cd04d1c37b29b"
+LOCK_SHA256 = "c7addecb22126eb1280f09c21be8af8ab102adab1f18b8cf5e136dbe6aad6b87"
 MAX_INPUT_BYTES = 1_048_576
 
 

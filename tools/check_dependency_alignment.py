@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # SIM-REAL-WITNESS — development dependency alignment
@@ -22,7 +22,7 @@ from typing import TextIO, TypedDict, cast
 
 from bootstrap_native_tools import bootstrap_native_tools
 
-PROVENANCE_SHA256 = "3383e81c4e2a6a47ea84a3d78c9c4068e7c4c00c5e34e144196d629cd97c2e24"
+PROVENANCE_SHA256 = "087348dba2e573b7a826404fc5d4966756bb922fbe5392a79ca8346ca71a8db3"
 MAX_INPUT_BYTES = 2_097_152
 
 
